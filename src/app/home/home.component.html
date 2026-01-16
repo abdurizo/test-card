@@ -1,0 +1,8 @@
+ <main class="container main">
+    <div class="cards">
+      <card 
+      *ngFor="let item of cards" [card]="item"
+      [routerLink]="['datails',item.id]"
+      ></card>
+    </div>
+  </main>

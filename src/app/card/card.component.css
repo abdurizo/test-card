@@ -1,0 +1,32 @@
+.card {
+  border: 2px solid #e76f6f9c;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  overflow: hidden;
+  background: rgb(219, 218, 218);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card:hover .image {
+  transform: translateY(-30px) scale(0.8);
+  transition: 0.3s;
+}
+.title {
+  margin-top: 20px;
+  text-align: left;
+}
+.description {
+  color: #3534349c;
+  margin-top: 3px;
+}
+.image {
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  transition: 0.3s;
+  overflow: hidden;
+}

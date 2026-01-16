@@ -1,0 +1,8 @@
+.header{
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    border-bottom: 2px solid #cccccc93;
+    background-color: #1f1e1e;
+    color: #e6dede;
+}

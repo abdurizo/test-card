@@ -1,0 +1,12 @@
+<div class="wrap container">
+    <div class="block">
+        <h2 class="title">{{card?.title}}</h2>
+        <p class="text">{{card?.text}}</p>
+        <button [routerLink]="['']" class="exit">Exit</button>
+    </div>
+    <div class="block">
+        <div class="image">
+            <img [src]="card?.photo" alt="">
+        </div>
+    </div>
+</div>
